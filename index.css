@@ -1,0 +1,61 @@
+img{
+  width: 100%;
+  max-width: 500px;
+  object-fit: none;
+  vertical-align: middle; 
+  padding-left: 15px; 
+}
+.wrapper{
+    padding: 0 15px;
+    display: flex;/*aligns child elements horizontall*/
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    background-color: rgb(16, 5, 66);
+    color: rgb(11, 171, 235);
+    border-radius: 0px;
+    
+}
+.motto{
+    flex: 1;
+    font-size:25px
+}
+.motto h5{
+    font-family:  Georgia,  serif;
+    font-weight: lighter;
+    font-style: oblique;
+}
+.motto h2{
+    font-size: 35px;
+    word-spacing: 1em;
+    letter-spacing: .01em;
+    justify-self: center;
+}
+footer, .portifolio{
+    clear: both;
+color: #ffffff;
+background-color: #7ea7be;
+height: 30px;}
+   footer{font-size: 20px;
+    
+    color: black;
+    text-align: center;
+    
+    
+    
+    margin-top: 30%;
+    
+}
+body{
+    background-image: url(PHOTOS/bg3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.head{
+    text-align: center;
+}
+.portifolio a{
+    display: inline;
+}

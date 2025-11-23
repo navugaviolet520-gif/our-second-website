@@ -1,0 +1,127 @@
+
+body{
+    background-color:   rgb(253, 253, 255);
+    height: 150px;
+    background-image: url(PHOTOS/bg9.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.wrapper{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding:0 15px;
+    flex-wrap: wrap;
+    gap:1rem;
+    background-color: rgb(16, 5, 66);
+    color: rgb(11, 171, 235);
+    
+}
+.motto{
+    font-size: 10px;
+   /* font-weight: 700;*/
+    text-decoration:none;
+    font-style:italic;
+    font-family:sans-serif;
+   
+    color: aqua;
+    flex: 1;
+    
+    
+}
+.motto h2{
+    font-size: 35px;
+    justify-self: center;
+    font-weight: 800;
+    
+}
+.motto h5{
+    font-size: 20px;
+    font-weight: lighter;
+    font-style: oblique;
+    font-family: Georgia, serif;
+
+}
+
+      
+    
+     img {
+      max-width: 400px;
+      object-fit: cover;
+      width: 100%;
+      vertical-align: middle
+    }/*
+    .navbar ul
+    {
+        display: flex;
+        
+    }
+    .navbar ul li{
+        list-style: none;
+        margin-left: 35%;
+    }
+    .navbar ul li a{
+        font-size: 20px;
+        font-weight: 500;
+        text-decoration: none;
+        transition: .5s;
+        color: white;
+    }
+    .navbar ul li:hover a{
+        color:turquoise;
+    }*/
+    footer{
+       
+        color: #000;
+        margin-top: 30%;
+        text-align: center;
+        font-size: 20px;
+        padding: ;
+        
+       
+        border: 20px;
+    }
+footer, .portifolio{
+    background-color: rgb(124, 166, 172);
+    clear: both;
+    height: 30px;
+}
+.portifolio{
+  
+padding: 5px 0px 5px 30px;
+}
+.info h1{
+text-align:center;
+font-size: 40px;
+font-style:unset;
+font-family:Arial, Helvetica, sans-serif;
+color:rgb(39, 3, 73);
+}
+.info p{
+  width: 300px;
+  padding:20px;  
+  background-image:url(PHOTOS/bg8.jpg);
+  
+  background-size: cover;
+  background-position:10px ;
+  background-color: rgb(173, 248, 223);
+color: black;
+border: 2px solid #008b8b; /* Dark gray - subtle and professional */
+/* Alternative options:
+border: 2px solid #555; - Medium gray
+border: 2px solid #2c3e50; - Dark blue-gray
+border: 2px solid #34495e; - Slate gray
+border: 2px solid rgba(0,0,0,0.2); - Transparent black (soft)
+border: 2px solid #008B8B; - Dark cyan (matches your theme)
+*/
+transition:all 2s;
+border-radius:8px 8px 8px 8px;
+display: inline-block;
+}
+.info p:hover{
+    width: 320px;
+    height: 300px;
+    transform: scale(1,1);
+    background-image: url(PHOTOS/bg7.jpg);
+
+}
